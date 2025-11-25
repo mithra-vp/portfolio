@@ -1,0 +1,149 @@
+.work {
+  width: 100%;
+  padding: 80px 20px;
+  background-color: #0f172a;
+  text-align: center;
+}
+
+.work-title {
+  font-size: 36px;
+  font-weight: bold;
+  color: white;
+  margin-bottom: 40px;
+  margin-top: 5%;
+
+}
+
+.work-container {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  /* flex-wrap: wrap; */
+
+}
+
+
+.work-card {
+  width: 300px;
+  padding: 25px;
+  background: #0f172a;
+  border-radius: 20px;
+  backdrop-filter: blur(10px);
+  color: #cde7ff;
+  transition: 0.3s;
+  border: 2px solid #10d5ff;
+}
+
+
+.work-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0px 0px 25px  #10d5ff;
+}
+
+.work-card h3 {
+  font-size: 20px;
+  color: #10d5ff;
+}
+
+.work-card h4 {
+  font-size: 18px;
+  margin: 8px 0;
+  color: white;
+}
+
+.work-card p {
+  font-size: 15px;
+  margin: 10px 0 15px;
+}
+
+.work-btn {
+  margin-top: 20px;
+  padding: 10px 28px;
+  background:  #10d5ff;
+  border: none;
+  border-radius: 8px;
+  color: #0f172a;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+  text-decoration: none;
+}
+
+.work-btn:hover {
+  background: transparent;
+  color:  #10d5ff;
+  border: 2px solid  #10d5ff;
+}
+
+
+
+@media (max-width: 900px) {
+  .work-title {
+    font-size: 32px;
+  }
+
+  .work-container {
+    gap: 25px;
+  }
+
+  .work-card {
+    width: 280px;
+    padding: 22px;
+  }
+
+
+
+/* ======================
+      MOBILE (max 600px)
+   ====================== */
+
+@media (max-width: 600px) {
+  .work-title {
+    font-size: 28px;
+    margin-bottom: 30px;
+  }
+
+  .work-container {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .work-card {
+    width: 90%;
+    padding: 20px;
+  }
+}
+
+
+/* ======================
+   EXTRA SMALL MOBILE (max 400px)
+   ====================== */
+
+@media (max-width: 400px) {
+  .work-title {
+    font-size: 24px;
+  }
+
+  .work-card h3 {
+    font-size: 18px;
+  }
+
+  .work-card h4 {
+    font-size: 16px;
+  }
+
+  .work-card p {
+    font-size: 14px;
+  }
+
+  .work-card {
+    width: 95%;
+    padding: 18px;
+  }
+
+  .work-btn {
+    padding: 8px 22px;
+  }
+}
+}

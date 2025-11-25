@@ -1,0 +1,428 @@
+/* MAIN BANNER SECTION */
+.home {
+    width: 100%;
+    height: 100vh;
+    background: #0f172a;
+    /* dark blue */
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 8%;
+}
+
+.home-content {
+    opacity: 0;
+    transform: translateX(-80px);
+    animation: slideLeft 1s ease-out forwards;
+}
+
+@keyframes slideLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-80px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* LEFT TEXT */
+.home-content h3 {
+    font-size: 28px;
+    font-weight: 600;
+}
+
+.home-content h1 {
+    font-size: 55px;
+    margin: 10px 0;
+    font-weight: 700;
+}
+
+.typing-text {
+    color: #10d5ff;
+    border-right: 2px solid  #10d5ff;
+    white-space: nowrap;
+    overflow: hidden;
+    width: 0;
+
+    line-height: 1em;
+    /* keeps text aligned */
+    vertical-align: middle;
+
+    display: inline-block;
+    animation: typing 3s steps(25) forwards, blink 0.7s step-end infinite;
+}
+
+/* Typing animation */
+@keyframes typing {
+    from {
+        width: 0;
+    }
+
+    to {
+        width: 330px;
+    }
+
+    /* adjust width until full text is visible */
+}
+
+/* Blinking cursor */
+@keyframes blink {
+    from {
+        border-color: transparent;
+    }
+
+    to {
+        border-color:  #10d5ff;
+    }
+}
+
+
+.home-content p {
+    width: 80%;
+    line-height: 1.6;
+    margin: 10px 0 25px;
+    color: #d1d5db;
+}
+
+/* SOCIAL ICONS */
+.social-media a {
+    display: inline-flex;
+    width: 45px;
+    height: 45px;
+    align-items: center;
+    justify-content: center;
+    background: transparent;
+    border: 2px solid #10d5ff;
+    border-radius: 50%;
+    color: #10d5ff;
+    margin-right: 10px;
+    font-size: 20px;
+    transition: .4s;
+}
+
+.social-media a:hover {
+    background: #10d5ff;
+    color: #0f172a;
+}
+
+/* RIGHT IMAGE + HEXAGON SHAPE */
+.home-img {
+    position: relative;
+}
+
+.hexagon {
+    width: 350px;
+    height: 350px;
+    border-radius: 50%;
+    background:  #10d5ff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0px 0px 35px #00eaff;
+    object-fit: cover;
+
+}
+
+.hexagon img {
+    width: 90%;
+    height: 90%;
+    border-radius: 50%;
+    width: 350px;
+    object-fit: cover;
+
+}
+
+/* Main services container */
+.ser {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 40px;
+    background-color: #0f172a;
+    padding: 60px 80px;
+    color: white;
+}
+
+/* Left box */
+.ser-box:nth-child(1) {
+    flex: 1;
+}
+
+.ser-box:nth-child(1) h2 {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.ser-box:nth-child(1) h2 span {
+    color: #10d5ff;
+}
+
+/* Right column (cards) */
+.ser-box:nth-child(2) {
+    flex: 1.2;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+/* Individual service card */
+.ser-card {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 25px;
+    border-radius: 12px;
+    border-left: 4px solid #10d5ff;
+    backdrop-filter: blur(6px);
+    opacity: 0;
+    transform: translateY(40px);
+    transition: .6s ease-out;
+}
+
+
+
+/* when visible */
+.ser-card.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+.ser-card h3 {
+    font-size: 22px;
+    margin-bottom: 10px;
+    color: #10d5ff;
+}
+
+.ser-card p {
+    opacity: 0.85;
+    line-height: 1.6;
+}
+
+/* Hover animation */
+.ser-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 0 18px #10d5ff;
+}
+
+/* Button style */
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 22px;
+    background: #10d5ff;
+    color: #000;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: .4s;
+}
+
+.btn:hover {
+    background: transparent;
+    color: #10d5ff;
+    border: 2px solid  #10d5ff;
+}
+
+
+.edu {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 60px 20px;
+    background: #0f172a;
+    min-height: 60vh;
+}
+
+.edu-box {
+    max-width: 750px;
+    text-align: center;
+    background: #0f172a;
+    padding: 30px 40px;
+    border-radius: 20px;
+    backdrop-filter: blur(10px);
+
+    /* Glow effect */
+    box-shadow: 0 0 20px rgba(0, 200, 255, 0.5),
+        0 0 40px rgba(0, 200, 255, 0.2);
+}
+
+.edu-box h2 {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+    color:  #10d5ff;
+}
+
+.edu-box h2 span {
+    color: #fff;
+}
+
+.edu-box p {
+    font-size: 1.1rem;
+    color: #ddd;
+    line-height: 1.8;
+}
+
+.edu-box svg {
+    font-size: 3rem;
+    color: #10d5ff;
+    margin-bottom: 10px;
+}
+
+
+
+/* ===========================
+   TABLET RESPONSIVE (max 900px)
+   =========================== */
+@media (max-width: 900px) {
+
+    /* HOME SECTION */
+    .home {
+        flex-direction: column-reverse;
+        text-align: center;
+        height: auto;
+        padding: 60px 20px;
+        gap: 40px;
+    }
+
+    .home-content h1 {
+        font-size: 42px;
+    }
+
+    .home-content h3 {
+        font-size: 24px;
+    }
+
+    .home-content p {
+        width: 100%;
+        font-size: 16px;
+    }
+
+    .hexagon {
+        width: 280px;
+        height: 280px;
+    }
+
+    .hexagon img {
+        width: 270px;
+    }
+
+
+    /* SERVICES SECTION */
+    .ser {
+        flex-direction: column;
+        padding: 40px 25px;
+        gap: 30px;
+    }
+
+    .ser-box:nth-child(1),
+    .ser-box:nth-child(2) {
+        width: 100%;
+    }
+
+    .ser-card {
+        padding: 20px;
+    }
+
+    .ser-box:nth-child(1) h2 {
+        font-size: 32px;
+    }
+
+
+    /* EDUCATION */
+    .edu-box {
+        max-width: 100%;
+        padding: 25px 25px;
+    }
+
+    .edu-box h2 {
+        font-size: 2rem;
+    }
+}
+
+
+
+/* ===========================
+   MOBILE RESPONSIVE (max 600px)
+   =========================== */
+@media (max-width: 600px) {
+
+    /* HOME SECTION */
+    .home-content h1 {
+        font-size: 34px;
+    }
+
+    .home-content h3 {
+        font-size: 20px;
+    }
+
+    .typing-text {
+        width: 220px !important;
+        font-size: 18px;
+    }
+
+    .hexagon {
+        width: 90px;
+        height: 90px;
+    }
+
+    .home-img {
+        padding-right: 15%;
+
+
+    }
+
+    /* Services */
+    .ser {
+        padding: 30px 15px;
+    }
+
+    .ser-card {
+        padding: 18px;
+    }
+
+    .ser-box:nth-child(1) h2 {
+        font-size: 28px;
+    }
+
+    /* Education */
+    .edu-box {
+        padding: 20px 15px;
+    }
+
+    .edu-box h2 {
+        font-size: 1.8rem;
+    }
+}
+
+
+
+/* ===========================
+   EXTRA SMALL MOBILE (max 400px)
+   =========================== */
+@media (max-width: 400px) {
+
+    .home-content h1 {
+        font-size: 28px;
+    }
+      .hexagon {
+        width: 90px;
+        height: 90px;
+    }
+
+    .home-img {
+        padding-right: 15%;
+
+
+    }
+    .typing-text {
+        width: 170px !important;
+        font-size: 15px;
+    }
+
+    .ser-card {
+        padding: 15px;
+    }
+}

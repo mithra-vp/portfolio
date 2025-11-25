@@ -1,0 +1,145 @@
+/* Reset */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body, html {
+  overflow-x: hidden;
+}
+
+
+/* Navbar container */
+nav {
+  width: 100%;
+  padding: 20px 60px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: fixed;
+  top: 0;
+  z-index: 1000;
+
+
+  background: transparent;
+  border-bottom: 1px solid transparent;
+  transition: 0.4s ease;
+}
+
+nav.scrolled {
+  background: rgba(15, 23, 42, 0.7); /* bluish transparent */
+  backdrop-filter: blur(15px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 0 0 20px 20px;  /* bottom rounded */
+  padding: 20px 30px;         
+}
+/* Logo */
+.logo {
+  font-size: 26px;
+  font-weight: bold;
+  color: #10d5ff; /* sky blue */
+  text-decoration: none;
+}
+.logo::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  width: 0%;
+  height: 2px;
+  background: #10d5ff; /* cyan glow */
+  box-shadow: 0 0 10px #10d5ff;
+  transition: 0.3s ease;
+}
+/* Navigation Links */
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 35px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #10d5ff; /* sky blue */
+  font-size: 17px;
+  letter-spacing: 0.5px;
+  position: relative;
+  transition: 0.3s ease;
+}
+
+/* Hover underline effect */
+nav ul li a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  width: 0%;
+  height: 2px;
+  background: #10d5ff; /* cyan glow */
+  box-shadow: 0 0 10px  #10d5ff;
+  transition: 0.3s ease;
+}
+
+nav ul li a:hover {
+  color: white;
+}
+
+nav ul li a:hover::after {
+  width: 100%;
+}
+
+/* Active (Home highlighted like screenshot) */
+nav ul li a.active {
+  color: white;
+}
+
+nav ul li a.active::after {
+  width: 100%;
+}
+
+/* Mobile menu icon */
+.menu-icon {
+  display: none;
+}
+.menu-icon span {
+  display: block;
+  width: 25px;
+  height: 3px;
+  background:  #10d5ff; /* sky blue */
+  margin: 5px 0;
+  border-radius: 3px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  nav {
+    padding: 15px 20px;
+  }
+
+  .menu-icon {
+    display: block;
+    cursor: pointer;
+  }
+
+  nav ul {
+    display: none;
+    flex-direction: column;
+    background: rgba(20, 25, 35, 0.95);
+    backdrop-filter: blur(6px);
+    position: absolute;
+    top: 70px;
+    right: 20px;
+    width: 200px;
+    padding: 20px;
+    border-radius: 8px;
+  }
+
+  nav ul.show {
+    display: flex;
+  }
+}
